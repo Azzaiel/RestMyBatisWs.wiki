@@ -1,6 +1,6 @@
 Introduction:
 
-This is a Template Project for a Restful Webservice. 
+This is a Template Project for a Restful Web-service. 
 
 Main:
 - Jersy Rest
