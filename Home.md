@@ -1,6 +1,8 @@
 Introduction:
 
-This is a Template Project for a Restful Webservice. Containing below main technologies:
+This is a Template Project for a Restful Webservice. 
+
+Main:
 - Jersy Rest
 - Spring
 - MyBatis
